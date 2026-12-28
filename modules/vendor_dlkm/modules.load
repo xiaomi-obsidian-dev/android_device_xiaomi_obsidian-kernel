@@ -140,7 +140,6 @@ load_track.ko
 cpuqos_v3.ko
 widevine_driver.ko
 mtk_perf_common.ko
-perf_common_v.ko
 arm_dsu_pmu.ko
 scheduler.ko
 cpufreq_sugov_ext.ko
@@ -165,7 +164,6 @@ mac80211.ko
 libarc4.ko
 fmradio_drv_mt6631_6635.ko
 mtk_fpsgo_v3.ko
-fpsgo.ko
 sec.ko
 mtk_disp_sec.ko
 vdec-fmt.ko
@@ -175,8 +173,6 @@ mtk-swpm-dbg-v6789.ko
 clk-disable-unused.ko
 mtk-pm-domain-disable-unused.ko
 mi_thermal_message.ko
-mi_schedule.ko
-metis.ko
 perfhelper.ko
 binder_prio.ko
 mi_wmark.ko
