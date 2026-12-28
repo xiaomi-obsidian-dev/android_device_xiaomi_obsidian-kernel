@@ -6,5 +6,3 @@ DTB and DTBO are taken from the stock OS3.0.305.0.WOFMIXM build.
 The vendor_dlkm and vendor ramdisk modules are built from source:
 - https://github.com/xiaomi-obsidian-dev/android_kernel_xiaomi_obsidian-device-modules
 - https://github.com/xiaomi-obsidian-dev/android_kernel_xiaomi_obsidian-kernel-modules
-
-The closed source Xiaomi modules are taken from the stock build.

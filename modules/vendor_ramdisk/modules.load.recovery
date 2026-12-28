@@ -3,7 +3,6 @@ bootprof.ko
 dbgtop-drm.ko
 mrdump.ko
 mtk_sync.ko
-mi_memory.ko
 mtk_disp_notify.ko
 hq_notify.ko
 aee_aed.ko
@@ -189,8 +188,6 @@ arm_dsu_pmu.ko
 sec.ko
 zram.ko
 hq_fuel_algorithm.ko
-mi_schedule.ko
-metis.ko
 perfhelper.ko
 haptic.ko
 fshaptic_o.ko
